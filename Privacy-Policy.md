@@ -58,20 +58,7 @@ l   适用法律与争议解决
 
 3、第三方收集和使用的信息
 
-**3.1 友盟+移动统计SDK**
-
-提供方名称：友盟同欣（北京）科技有限公司
-
-目的：移动应用统计分析
-
-方式：集成SDK，SDK收集传输个人信息
-
-收集个人信息范围：设备Mac地址、IP地址、设备信息（IMEI/MAC/Android ID/IDFA/OpenUDID/GUID/SIM卡IMSI/地理位置等）
-
-隐私政策链接：
-[https://www.umeng.com/page/policy](https://www.umeng.com/page/policy)
-
-**3.2 Bmob SDK**
+**3.1 Bmob SDK**
 
 提供方名称：广州市比目网络科技有限公司
 
@@ -82,7 +69,7 @@ l   适用法律与争议解决
 隐私政策链接：
 [https://www.bmob.cn/privacy](https://www.bmob.cn/privacy)
 
-**3.3 Bugly SDK**
+**3.2 Bugly SDK**
 
 提供方名称：深圳市腾讯计算机系统有限公司
 
