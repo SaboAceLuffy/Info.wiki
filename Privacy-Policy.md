@@ -1,4 +1,4 @@
-更新日期：2021年12月04日
+更新日期：2023年01月19日
 
 **隐私政策**
 
@@ -73,14 +73,25 @@ l   适用法律与争议解决
 
 提供方名称：深圳市腾讯计算机系统有限公司
 
-目的：用于异常上报、运营统计、应用升级
+目的：用于异常上报
 
-方式：集成SDK，SDK收集传输个人信息
-
-收集个人信息范围：主要包括日志信息（包括：第三方开发者自定义日志、Logcat日志以及APP崩溃堆栈信息）、设备ID（包括：androidid以及idfv）、联网信息、系统名称、系统版本以及国家码等
+方式：集成SDK，SDK收集传输信息
 
 隐私政策链接:
 [https://privacy.qq.com/document/preview/fc748b3d96224fdb825ea79e132c1a56](https://privacy.qq.com/document/preview/fc748b3d96224fdb825ea79e132c1a56)
+
+**3.3 友盟SDK**
+
+提供方名称：友盟同欣（北京）科技有限公司、北京锐讯灵通科技有限公司
+
+目的：用于运营统计
+
+方式：集成SDK，SDK收集传输信息
+
+隐私权政策链接：
+[https://www.umeng.com/page/policy](https://www.umeng.com/page/policy)
+
+收集个人信息范围：主要包括日志信息（包括：第三方开发者自定义日志、Logcat日志以及APP崩溃堆栈信息）、设备ID（包括：androidid以及idfv）、联网信息、系统名称、系统版本以及国家码等
 
 4、使用规则
 
